@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f4ef" />
+  <meta name="description" content="A little naming workshop for the things, teams and ideas that deserve a good name. Make a shortlist, spin it, and keep everything on your device." />
+  <meta property="og:title" content="Wheel It Names — find the name in there" />
+  <meta property="og:description" content="Turn a blank page into a shortlist. Then let the wheel choose." />
+  <meta property="og:image" content="/public/name-orbit.png" />
+  <title>Wheel It Names — find the name in there</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="Wheel It Names home"><span>wheel it <b>names</b></span></a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a class="nav-cta" href="#workshop">Start naming <span aria-hidden="true">↘</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR LITTLE NAMING WORKSHOP</div>
+        <h1>The name is<br />in there <span>somewhere.</span></h1>
+        <p class="hero-intro">For the new group chat, side project, Sunday market stall or very important houseplant. Find a few good names, then let the wheel settle it.</p>
+        <a class="primary-button" href="#workshop">Make some names <span aria-hidden="true">↓</span></a>
+        <div class="hero-note"><span class="tiny-lock" aria-hidden="true">✳</span> No account. No uploads. Just you and a good name.</div>
+      </div>
+      <div class="hero-art" aria-label="A shimmering glass orb with a colorful swirl">
+        <div class="art-halo"></div>
+        <img src="/public/name-orbit.png" alt="A translucent, iridescent glass orb" />
+        <div class="art-caption"><span class="caption-dot"></span><span><b>A little spark.</b><br />A name worth keeping.</span></div>
+        <div class="orbit-tag">IDEAS, IN MOTION <span>✳</span></div>
+      </div>
+    </section>
+
+    <div class="ad-wrap wrap" aria-label="Advertisement">
+      <div class="ad-label">A LITTLE SPACE TO KEEP THIS TOOL FREE</div>
+      <div class="ad-slot" id="ad-slot"><span>Thoughtful ads may appear here</span></div>
+    </div>
+
+    <section class="workshop wrap" id="workshop">
+      <div class="section-heading">
+        <div><div class="eyebrow section-eyebrow">THE NAME MAKER <span>01 — 02</span></div><h2>Start with a <em>what if.</em></h2></div>
+        <div class="saved-indicator" id="saved-indicator"><span></span> Saved on this device</div>
+      </div>
+
+      <div class="studio-grid">
+        <section class="idea-panel glass-panel" aria-labelledby="idea-title">
+          <div class="panel-topline"><span class="step-number">01</span><span class="panel-kicker">A FEW STARTING POINTS</span><span class="sparkle">✳</span></div>
+          <h3 id="idea-title">What are we naming?</h3>
+          <label class="sr-only" for="subject">Describe what you’re naming</label>
+          <div class="input-wrap"><input id="subject" maxlength="90" value="a neighbourhood supper club" placeholder="e.g. a neighbourhood supper club" autocomplete="off" /><span class="input-count" id="char-count">0 / 90</span></div>
+          <div class="choice-block">
+            <div class="field-label">PICK A VIBE <span>choose one</span></div>
+            <div class="vibe-list" role="group" aria-label="Choose a naming vibe">
+              <button class="vibe-chip selected" data-vibe="playful" aria-pressed="true">Playful</button>
+              <button class="vibe-chip" data-vibe="warm" aria-pressed="false">Warm &amp; lovely</button>
+              <button class="vibe-chip" data-vibe="bold" aria-pressed="false">A little bold</button>
+              <button class="vibe-chip" data-vibe="sleek" aria-pressed="false">Clean &amp; simple</button>
+            </div>
+          </div>
+          <div class="field-label seed-label">ANY WORDS TO WORK IN? <span>optional</span></div>
+          <label class="sr-only" for="seed">Optional words to include</label>
+          <input class="seed-input" id="seed" maxlength="40" placeholder="e.g. Sunday, moss, number 8" autocomplete="off" />
+          <button class="generate-button" id="generate-button"><span class="button-spark">✳</span> Make me a fresh batch <span class="button-arrow">↗</span></button>
+          <p class="privacy-note"><span aria-hidden="true">⌁</span> Your ideas stay right here in this browser.</p>
+        </section>
+
+        <section class="results-panel" aria-labelledby="results-title">
+          <div class="results-head"><div><div class="panel-kicker">THE IDEA BOARD <span class="result-count" id="result-count">06 IDEAS</span></div><h3 id="results-title">Pick your favourites.</h3></div><button class="text-button" id="reroll-button" aria-label="Make a fresh batch of name ideas">Another batch <span aria-hidden="true">↻</span></button></div>
+          <div class="ideas-grid" id="ideas-grid" aria-live="polite"></div>
+          <div class="results-foot"><span>Tap a name to send it to the wheel.</span><span><kbd>↵</kbd> to make names</span></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="wheel-section wrap" id="wheel-section">
+      <div class="wheel-heading"><div><div class="eyebrow section-eyebrow">THE GRAND DECIDER <span>02 — 02</span></div><h2>Now, let it <em>choose.</em></h2><p>Put your finalists on the wheel. Take a breath. Give it a spin.</p></div><div class="wheel-tip"><span>GOOD TO KNOW</span><br />Your shortlist is saved on this device.<br />Nothing leaves your browser.</div></div>
+      <div class="wheel-card glass-panel">
+        <div class="wheel-stage">
+          <div class="wheel-rim"><div class="wheel-pointer" aria-hidden="true"></div><canvas id="wheel" width="520" height="520" aria-label="Name decision wheel"></canvas><button class="spin-center" id="spin-button" aria-label="Spin the wheel"><span>SPIN</span><b>↗</b></button></div>
+          <div class="wheel-stage-label"><span class="live-dot"></span> <span id="wheel-status">READY WHEN YOU ARE</span></div>
+          <div class="winner-callout" id="winner-callout" role="status" aria-live="polite"></div>
+        </div>
+        <div class="shortlist-panel">
+          <div class="shortlist-head"><div><div class="panel-kicker">YOUR SHORTLIST <span id="shortlist-count">0 / 12</span></div><h3>The contenders</h3></div><button class="clear-button" id="clear-button">Clear all</button></div>
+          <div class="shortlist-list" id="shortlist-list"></div>
+          <form class="add-form" id="add-form"><label class="sr-only" for="custom-name">Add your own name</label><input id="custom-name" maxlength="36" placeholder="Add your own contender…" autocomplete="off" /><button aria-label="Add name to shortlist" type="submit">Add <span aria-hidden="true">+</span></button></form>
+          <div class="shortlist-actions"><button class="outline-button" id="share-button"><span aria-hidden="true">↗</span> Share list</button><button class="outline-button" id="download-button"><span aria-hidden="true">↓</span> Save as text</button></div>
+          <p class="shortlist-hint" id="shortlist-hint">Add at least two names to give the wheel a choice.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section wrap" id="how-it-works">
+      <div class="how-title"><div class="eyebrow section-eyebrow">NO BIG PROCESS <span>JUST A NICE ONE</span></div><h2>A tiny bit of structure.<br /><em>A lot less blank page.</em></h2></div>
+      <div class="how-steps"><article><span class="how-number">01</span><h3>Give it a little context.</h3><p>Tell us what needs a name, pick a mood, and add a word if you have one in mind.</p></article><article><span class="how-number">02</span><h3>Keep what clicks.</h3><p>Browse a fresh mix of name ideas. Tap any that make you smile to shortlist them.</p></article><article><span class="how-number">03</span><h3>Let chance have a say.</h3><p>Spin the wheel or share your shortlist. Your ideas stay stored on your device.</p></article></div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap"><a class="brand footer-brand" href="#top"><span>wheel it <b>names</b></span></a><p>A small tool for the things that need a name. Made to be useful, not mysterious.</p><div class="footer-right"><span>Made for the maybe-named.</span><a href="/privacy.html">Privacy</a><a href="#top">Back to top ↑</a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
