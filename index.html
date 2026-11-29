@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WheelItNames.com — Brand &amp; Visual Asset Pack</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32x32.png" />
+  <link rel="shortcut icon" href="assets/brand/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg-canvas: #ffffff;
+      --bg-warm: #f7f6f2;
+      --bg-subtle: #f1f2f6;
+      --ink: #15171e;
+      --ink-secondary: #525766;
+      --ink-muted: #7a8091;
+      --border: rgba(21, 23, 30, 0.09);
+      --border-strong: rgba(21, 23, 30, 0.16);
+      --glass-bg: rgba(255, 255, 255, 0.76);
+      --accent-start: #4f6ef7;
+      --accent-end: #7c5cfa;
+      --accent-grad: linear-gradient(135deg, #4f6ef7 0%, #7c5cfa 100%);
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 10px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg-canvas);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Sticky Studio Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-lockup img {
+      width: 32px;
+      height: 32px;
+      display: block;
+    }
+    .brand-wordmark {
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+    .brand-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      margin-left: 4px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 28px;
+      position: relative;
+    }
+
+    /* Live Hero Preview Section */
+    .hero-stage {
+      position: relative;
+      padding: 76px 0 84px;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-bg-orbit {
+      position: absolute;
+      right: -120px;
+      top: -160px;
+      width: 920px;
+      height: 920px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.9;
+    }
+    .hero-bg-blur {
+      position: absolute;
+      right: 4%;
+      top: 8%;
+      width: 760px;
+      height: 560px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.02fr 1.08fr;
+      align-items: center;
+      gap: 44px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-grad);
+    }
+    h1 {
+      font-size: clamp(2.25rem, 4vw, 3.35rem);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      font-weight: 750;
+      margin-bottom: 18px;
+    }
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--ink-secondary);
+      max-width: 500px;
+      margin-bottom: 28px;
+    }
+    .cta-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1px solid var(--ink);
+    }
+    .btn-glass {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: var(--glass-bg);
+      backdrop-filter: blur(12px);
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1px solid var(--border-strong);
+    }
+    .hero-visual {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+    .hero-visual img {
+      width: 100%;
+      max-width: 640px;
+      height: auto;
+      display: block;
+    }
+
+    /* Section Structure */
+    .section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .section-warm {
+      background: var(--bg-warm);
+    }
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+    .section-header h2 {
+      font-size: 1.75rem;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .section-header p {
+      color: var(--ink-secondary);
+      max-width: 620px;
+      font-size: 0.98rem;
+    }
+    .count-pill {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+    }
+
+    /* Surface Toggle Controls */
+    .surface-switcher {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      gap: 4px;
+    }
+    .surface-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+    .surface-btn.active {
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
+    }
+
+    /* Asset Cards */
+    .grid-brand {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 20px;
+    }
+    .grid-illustrations {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 24px;
+    }
+    .grid-icons {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 18px;
+    }
+
+    .asset-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .asset-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .preview-well {
+      height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      padding: 24px;
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      transition: background-color 0.2s ease;
+    }
+    .preview-well.surface-checker {
+      background-image:
+        linear-gradient(45deg, #f2f3f7 25%, transparent 25%),
+        linear-gradient(-45deg, #f2f3f7 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #f2f3f7 75%),
+        linear-gradient(-45deg, transparent 75%, #f2f3f7 75%);
+      background-size: 18px 18px;
+      background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+    }
+    .preview-well.surface-warm {
+      background-color: #f7f6f2;
+      background-image: none;
+    }
+    .preview-well.surface-dark {
+      background-color: #15171e;
+      background-image: none;
+    }
+
+    .preview-well-tall {
+      height: 270px;
+    }
+    .preview-well-tall img {
+      max-width: 100%;
+      max-height: 230px;
+      object-fit: contain;
+    }
+
+    .scale-pair {
+      display: flex;
+      align-items: flex-end;
+      gap: 18px;
+    }
+    .scale-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .scale-chip span {
+      font-size: 0.68rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: var(--ink-muted);
+    }
+    .preview-well.surface-dark .scale-chip span {
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    .asset-meta {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .asset-name {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .asset-desc {
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+      flex: 1;
+    }
+    .asset-size-note {
+      font-size: 0.77rem;
+      color: var(--ink-muted);
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+    }
+    .download-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .dl-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: var(--bg-warm);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .dl-chip:hover {
+      background: var(--ink);
+      color: #ffffff;
+    }
+
+    /* Palette Swatches */
+    .swatch-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+    .swatch {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .swatch-color {
+      height: 64px;
+      border-bottom: 1px solid var(--border);
+    }
+    .swatch-info {
+      padding: 10px 12px;
+      font-size: 0.8rem;
+    }
+    .swatch-info strong { display: block; font-size: 0.84rem; }
+    .swatch-info code { color: var(--ink-muted); font-size: 0.75rem; }
+
+    footer {
+      padding: 44px 0;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: left; }
+      .hero-visual { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="brand-lockup">
+        <img src="assets/brand/logo-mark.png" alt="WheelItNames symbol" />
+        <span class="brand-wordmark">WheelItNames</span>
+        <span class="brand-badge">Visual Asset Pack v1.0</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#brand">1–2. Logo &amp; Favicon</a>
+        <a href="#illustrations">3–4. 3D Illustrations</a>
+        <a href="#features">5. Feature Icons</a>
+        <a href="#categories">6. Category Icons</a>
+        <a href="#backgrounds">7. Backgrounds</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Live Hero Context Preview using actual exported assets + code typography -->
+  <section class="hero-stage">
+    <img class="hero-bg-orbit" src="assets/backgrounds/background-orbit.webp" alt="" aria-hidden="true" />
+    <img class="hero-bg-blur" src="assets/backgrounds/background-blur.webp" alt="" aria-hidden="true" />
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Name-Testing Creative Studio
+          </div>
+          <h1>Test how a name looks, sounds, and feels before you choose.</h1>
+          <p class="hero-lead">
+            Collect ideas for a baby, pet, business, team, or creative project. Compare contenders side by side, hear them spoken aloud, and invite calm feedback—all in one studio.
+          </p>
+          <div class="cta-row">
+            <a href="#brand" class="btn-primary">Inspect All 21 Individual Assets</a>
+            <a href="ASSET_GUIDE.md" class="btn-glass">View Asset Guide</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <picture>
+            <source srcset="assets/illustrations/hero-glass-names.webp" type="image/webp" />
+            <img src="assets/illustrations/hero-glass-names.png" alt="Floating liquid-glass blank name cards along a subtle orbital loop" width="640" height="480" />
+          </picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Surface Background Switcher Bar -->
+  <section class="section" id="brand">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Art Direction Palette &amp; Brand Marks</h2>
+          <p>Symbol-only interlocking W / twin name-loop mark — crisp at 512 px and unmistakable at 32 × 32 px and 16 × 16 px. Zero baked typography.</p>
+        </div>
+        <div class="surface-switcher" role="group" aria-label="Preview background surface">
+          <button class="surface-btn active" data-surface="white">Pure White</button>
+          <button class="surface-btn" data-surface="warm">Warm Off-White</button>
+          <button class="surface-btn" data-surface="checker">Alpha Grid</button>
+          <button class="surface-btn" data-surface="dark">Dark Surface</button>
+        </div>
+      </div>
+
+      <div class="swatch-row">
+        <div class="swatch">
+          <div class="swatch-color" style="background:#FFFFFF;"></div>
+          <div class="swatch-info"><strong>Studio White</strong><code>#FFFFFF</code></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#F7F6F2;"></div>
+          <div class="swatch-info"><strong>Warm Off-White</strong><code>#F7F6F2</code></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#15171E;"></div>
+          <div class="swatch-info"><strong>Studio Charcoal</strong><code>#15171E</code></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:#525766;"></div>
+          <div class="swatch-info"><strong>Restrained Slate</strong><code>#525766</code></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background:linear-gradient(135deg,#4F6EF7 0%,#7C5CFA 100%);"></div>
+          <div class="swatch-info"><strong>Refractive Accent</strong><code>#4F6EF7 → #7C5CFA</code></div>
+        </div>
+      </div>
+
+      <div class="grid-brand">
+        <article class="asset-card">
+          <div class="preview-well js-well">
+            <div class="scale-pair">
+              <div class="scale-chip">
+                <img src="assets/brand/logo-mark.png" width="88" height="88" alt="logo-mark" />
+                <span>88px</span>
+              </div>
+              <div class="scale-chip">
+                <img src="assets/brand/logo-mark.png" width="32" height="32" alt="logo-mark at 32px" />
+                <span>32px</span>
+              </div>
+            </div>
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">logo-mark (Accent)</div>
+            <p class="asset-desc">AI-generated 3D liquid-glass brand symbol combining satin charcoal anchor loop, frosted glass loop, and cool blue-violet edge prism.</p>
+            <div class="asset-size-note">Recommended: <strong>28–40 px</strong> navbar/footer · clear at <strong>32 × 32 px</strong></div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/brand/logo-mark.webp" download>WebP</a>
+              <a class="dl-chip" href="assets/brand/logo-mark.png" download>PNG 512px</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="preview-well js-well">
+            <div class="scale-pair">
+              <div class="scale-chip">
+                <img src="assets/brand/logo-mark-mono.png" width="88" height="88" alt="logo-mark monochrome" />
+                <span>Mono 3D</span>
+              </div>
+              <div class="scale-chip">
+                <img src="assets/brand/logo-mark-mono.png" width="32" height="32" alt="logo-mark mono 32px" />
+                <span>32px</span>
+              </div>
+            </div>
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">logo-mark-mono</div>
+            <p class="asset-desc">AI-generated monochrome 3D charcoal &amp; frosted silver-white glass variant with zero hue saturation.</p>
+            <div class="asset-size-note">Recommended: <strong>28–40 px</strong> · Monochrome neutral applications</div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/brand/logo-mark-mono.webp" download>Mono WebP</a>
+              <a class="dl-chip" href="assets/brand/logo-mark-mono.png" download>Mono PNG 512px</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="preview-well js-well">
+            <div class="scale-pair">
+              <div class="scale-chip">
+                <img src="assets/brand/favicon.png" width="80" height="80" alt="favicon 80px" />
+                <span>App Icon</span>
+              </div>
+              <div class="scale-chip">
+                <img src="assets/brand/favicon-32x32.png" width="32" height="32" alt="favicon 32px" />
+                <span>32px</span>
+              </div>
+              <div class="scale-chip">
+                <img src="assets/brand/favicon-32x32.png" width="16" height="16" alt="favicon 16px" />
+                <span>16px</span>
+              </div>
+            </div>
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">favicon</div>
+            <p class="asset-desc">AI-generated simplified chunky 3D silhouette for browser tabs, bookmarks, and mobile home screens.</p>
+            <div class="asset-size-note">Recommended: <strong>16 × 16</strong>, <strong>32 × 32</strong>, <strong>180 × 180</strong>, <strong>512 × 512 px</strong></div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/brand/favicon.ico" download>ICO</a>
+              <a class="dl-chip" href="assets/brand/favicon-32x32.png" download>32px PNG</a>
+              <a class="dl-chip" href="assets/brand/apple-touch-icon.png" download>180px Touch</a>
+              <a class="dl-chip" href="assets/brand/favicon.png" download>512px PNG</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 & 4. 3D Liquid-Glass Illustrations -->
+  <section class="section section-warm" id="illustrations">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>3D Liquid-Glass Studio Illustrations</h2>
+          <p>True alpha-extracted transparent 3D renders with pale frosted surfaces, polished bevels, and a single cool blue-violet edge refraction. Zero baked text or mock UI clutter.</p>
+        </div>
+        <span class="count-pill">3 Standalone 3D Scenes · PNG + Desktop WebP + Optimised WebP</span>
+      </div>
+
+      <div class="grid-illustrations">
+        <article class="asset-card">
+          <div class="preview-well preview-well-tall surface-checker js-well">
+            <img src="assets/illustrations/hero-glass-names-web.webp" alt="hero-glass-names" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">hero-glass-names</div>
+            <p class="asset-desc">Homepage hero illustration: three floating blank frosted liquid-glass name cards ascending along a slender metallic orbital ring, weighted for right-column hero placement.</p>
+            <div class="asset-size-note">Recommended: <strong>520–720 px</strong> wide on desktop right hero · <code>1600×1200</code> &amp; <code>960×720</code></div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/illustrations/hero-glass-names-web.webp" download>Web WebP (95 KB)</a>
+              <a class="dl-chip" href="assets/illustrations/hero-glass-names.webp" download>Hi-Res WebP (220 KB)</a>
+              <a class="dl-chip" href="assets/illustrations/hero-glass-names.png" download>PNG (1600×1200)</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="preview-well preview-well-tall surface-checker js-well">
+            <img src="assets/illustrations/about-explore-web.webp" alt="about-explore" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">about-explore</div>
+            <p class="asset-desc">About illustration 1 (Exploring Possibilities): five intact frosted white &amp; warm ivory glass cards fanning outward with a subtle blue-violet foreground prism.</p>
+            <div class="asset-size-note">Recommended: <strong>400–560 px</strong> wide in editorial story blocks · <code>1400×1050</code> &amp; <code>800×600</code></div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/illustrations/about-explore-web.webp" download>Web WebP (29 KB)</a>
+              <a class="dl-chip" href="assets/illustrations/about-explore.webp" download>Hi-Res WebP (71 KB)</a>
+              <a class="dl-chip" href="assets/illustrations/about-explore.png" download>PNG (1400×1050)</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="preview-well preview-well-tall surface-checker js-well">
+            <img src="assets/illustrations/about-compare-web.webp" alt="about-compare" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">about-compare</div>
+            <p class="asset-desc">About illustration 2 (Comparing &amp; Refining a Shortlist): two parallel vertical frosted glass slabs hovering in calm side-by-side alignment with a clear crystal sphere.</p>
+            <div class="asset-size-note">Recommended: <strong>400–560 px</strong> wide in editorial story blocks · <code>1400×1050</code> &amp; <code>800×600</code></div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/illustrations/about-compare-web.webp" download>Web WebP (71 KB)</a>
+              <a class="dl-chip" href="assets/illustrations/about-compare.webp" download>Hi-Res WebP (186 KB)</a>
+              <a class="dl-chip" href="assets/illustrations/about-compare.png" download>PNG (1400×1050)</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Feature Icons -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Feature Icons — Coherent Liquid-Glass Object Family</h2>
+          <p>8 individual icons shown at both 64 px display scale and 24 px compact UI scale. Clean standalone SVGs (~2 KB each) plus 256 × 256 px transparent PNG fallbacks.</p>
+        </div>
+        <span class="count-pill">8 Standalone Feature Icons</span>
+      </div>
+
+      <div class="grid-icons" id="feature-grid"></div>
+    </div>
+  </section>
+
+  <!-- 6. Category Icons -->
+  <section class="section section-warm" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2>Name-Use Category Icons</h2>
+          <p>5 tasteful, editorial-grade glass objects—avoiding cute baby clichés and generic corporate briefcase clip-art.</p>
+        </div>
+        <span class="count-pill">5 Standalone Category Icons</span>
+      </div>
+
+      <div class="grid-icons" id="category-grid"></div>
+    </div>
+  </section>
+
+  <!-- 7. Decorative Background Elements -->
+  <section class="section" id="backgrounds" style="position:relative; overflow:hidden;">
+    <img src="assets/backgrounds/background-ribbon.webp" alt="" aria-hidden="true" style="position:absolute; left:0; bottom:0; width:100%; pointer-events:none; opacity:0.65; z-index:0;" />
+    <div class="container" style="position:relative; z-index:1;">
+      <div class="section-header">
+        <div>
+          <h2>Subtle Decorative Background Elements</h2>
+          <p>Whisper-low contrast ambient assets engineered for <code>pointer-events: none; z-index: -1</code> so they never compete with dark text or primary actions.</p>
+        </div>
+        <span class="count-pill">3 Ambient Assets · SVG + WebP + PNG</span>
+      </div>
+
+      <div class="grid-illustrations">
+        <article class="asset-card">
+          <div class="preview-well preview-well-tall surface-warm js-well">
+            <img src="assets/backgrounds/background-ribbon-web.webp" alt="background-ribbon" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">background-ribbon</div>
+            <p class="asset-desc">Soft flowing translucent liquid-glass S-ribbon wave for wide section dividers and calm page transitions.</p>
+            <div class="asset-size-note">Recommended: <strong>1200–1920 px</strong> full-bleed ambient banner</div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/backgrounds/background-ribbon-web.webp" download>Web WebP</a>
+              <a class="dl-chip" href="assets/backgrounds/background-ribbon.webp" download>Hi-Res WebP</a>
+              <a class="dl-chip" href="assets/backgrounds/background-ribbon.png" download>PNG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="preview-well preview-well-tall surface-warm js-well">
+            <img src="assets/backgrounds/background-orbit.webp" alt="background-orbit" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">background-orbit</div>
+            <p class="asset-desc">Faint elliptical orbital curve with secondary harmonic dash track and subtle glass node bead.</p>
+            <div class="asset-size-note">Recommended: <strong>640–1100 px</strong> anchored off-center behind hero or studio canvas</div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/backgrounds/background-orbit.webp" download>WebP</a>
+              <a class="dl-chip" href="assets/backgrounds/background-orbit.png" download>PNG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="asset-card">
+          <div class="preview-well preview-well-tall surface-warm js-well">
+            <img src="assets/backgrounds/background-blur.webp" alt="background-blur" loading="lazy" />
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">background-blur</div>
+            <p class="asset-desc">Low-contrast atmospheric blur pairing warm studio ivory and cool blue-violet aura behind frosted glass UI panels.</p>
+            <div class="asset-size-note">Recommended: <strong>600×450 – 1200×900 px</strong> behind translucent cards</div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/backgrounds/background-blur.webp" download>WebP</a>
+              <a class="dl-chip" href="assets/backgrounds/background-blur.png" download>PNG</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      WheelItNames.com Visual Asset System · All 21 individual assets exported cleanly in <code>assets/</code> with documentation in <code>ASSET_GUIDE.md</code>.
+    </div>
+  </footer>
+
+  <script>
+    const features = [
+      { id: "icon-add-name", desc: "Add or collect a name — Frosted glass name card with luminous accent plus orb.", size: "24–32 px UI · 40–48 px cards" },
+      { id: "icon-pronunciation", desc: "Say a name aloud / pronunciation — Glass speech capsule with voice cadence bars & acoustic arcs.", size: "24–32 px UI · 40–48 px cards" },
+      { id: "icon-spelling", desc: "Check spelling & readability — Optical glass loupe inspecting clean rhythm bars (no letters).", size: "24–32 px UI · 40–48 px cards" },
+      { id: "icon-variations", desc: "Explore name variations — Fanned trio of translucent glass cards radiating from a pivot.", size: "24–32 px UI · 40–48 px cards" },
+      { id: "icon-compare", desc: "Compare two or more names — Twin side-by-side glass option slabs with elevated focal choice.", size: "24–32 px UI · 40–48 px cards" },
+      { id: "icon-shortlist", desc: "Save a shortlist — Layered frosted glass bookmark card with faceted accent star.", size: "24–32 px UI · 40–48 px cards" },
+      { id: "icon-share-feedback", desc: "Share a shortlist or invite feedback — Frosted share card overlapping a response bubble.", size: "24–32 px UI · 40–48 px cards" },
+      { id: "icon-checklist", desc: "Review practical name considerations — Frosted glass verification slate with accent ticks.", size: "24–32 px UI · 40–48 px cards" }
+    ];
+
+    const categories = [
+      { id: "category-baby", desc: "Baby names — Serene frosted crescent cradle holding a luminous glass pearl.", size: "28–36 px pills · 48–56 px cards" },
+      { id: "category-pet", desc: "Pet names — Minimalist frosted glass collar medallion with organic paw-pebble silhouette.", size: "28–36 px pills · 48–56 px cards" },
+      { id: "category-business", desc: "Business or brand names — Architectural glass prism monolith with diamond top facet.", size: "28–36 px pills · 48–56 px cards" },
+      { id: "category-team", desc: "Team or group names — Three interlocking translucent glass rings with triad center node.", size: "28–36 px pills · 48–56 px cards" },
+      { id: "category-project", desc: "Creative project or character names — Tilted frosted story frame with crystalline spark prism.", size: "28–36 px pills · 48–56 px cards" }
+    ];
+
+    function renderIconCards(items, dir, mountId) {
+      const mount = document.getElementById(mountId);
+      mount.innerHTML = items.map(item => `
+        <article class="asset-card">
+          <div class="preview-well js-well">
+            <div class="scale-pair">
+              <div class="scale-chip">
+                <img src="assets/${dir}/${item.id}.png" width="64" height="64" alt="${item.id}" />
+                <span>64px</span>
+              </div>
+              <div class="scale-chip">
+                <img src="assets/${dir}/${item.id}.png" width="24" height="24" alt="${item.id} 24px" />
+                <span>24px</span>
+              </div>
+            </div>
+          </div>
+          <div class="asset-meta">
+            <div class="asset-name">${item.id}</div>
+            <p class="asset-desc">${item.desc}</p>
+            <div class="asset-size-note">Recommended: <strong>${item.size}</strong></div>
+            <div class="download-chips">
+              <a class="dl-chip" href="assets/${dir}/${item.id}.png" download>PNG 256px</a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    renderIconCards(features, "icons", "feature-grid");
+    renderIconCards(categories, "categories", "category-grid");
+
+    document.querySelectorAll(".surface-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".surface-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const mode = btn.dataset.surface;
+        document.querySelectorAll(".js-well").forEach(well => {
+          well.classList.remove("surface-warm", "surface-checker", "surface-dark");
+          if (mode !== "white") well.classList.add(`surface-${mode}`);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
