@@ -1,0 +1,216 @@
+{
+  "brand": "WheelItNames.com",
+  "version": "1.0.0",
+  "theme": "light-first liquid-glass studio",
+  "palette": {
+    "canvas": "#FFFFFF",
+    "warmOffWhite": "#F7F6F2",
+    "charcoal": "#15171E",
+    "mutedGrey": "#525766",
+    "accentStart": "#4F6EF7",
+    "accentEnd": "#7C5CFA"
+  },
+  "assets": [
+    {
+      "id": "logo-mark",
+      "group": "brand",
+      "primary": "assets/brand/logo-mark.svg",
+      "variants": {
+        "png": "assets/brand/logo-mark.png",
+        "monoSvg": "assets/brand/logo-mark-mono.svg",
+        "monoPng": "assets/brand/logo-mark-mono.png",
+        "monoLightSvg": "assets/brand/logo-mark-mono-light.svg",
+        "monoLightPng": "assets/brand/logo-mark-mono-light.png"
+      },
+      "recommendedDisplaySize": "28x28px to 40x40px (header/footer), up to 96x96px (brand moments); tested clear at 32x32px",
+      "intendedUse": "Primary symbol-only brand mark beside code-typeset WheelItNames wordmark."
+    },
+    {
+      "id": "favicon",
+      "group": "brand",
+      "primary": "assets/brand/favicon.svg",
+      "variants": {
+        "ico": "assets/brand/favicon.ico",
+        "png32": "assets/brand/favicon-32x32.png",
+        "appleTouch180": "assets/brand/apple-touch-icon.png",
+        "png512": "assets/brand/favicon.png"
+      },
+      "recommendedDisplaySize": "16x16px, 32x32px (browser tab), 180x180px (Apple touch icon), 512x512px (PWA)",
+      "intendedUse": "Simplified high-contrast app icon and browser favicon."
+    },
+    {
+      "id": "hero-glass-names",
+      "group": "illustrations",
+      "primary": "assets/illustrations/hero-glass-names.webp",
+      "variants": {
+        "web": "assets/illustrations/hero-glass-names-web.webp",
+        "png": "assets/illustrations/hero-glass-names.png"
+      },
+      "dimensions": "1600x1200 (desktop), 960x720 (web)",
+      "recommendedDisplaySize": "520px–720px wide on desktop right hero column; 320px–460px on mobile",
+      "intendedUse": "Homepage hero right-hand 3D liquid-glass composition suggesting names explored and compared."
+    },
+    {
+      "id": "about-explore",
+      "group": "illustrations",
+      "primary": "assets/illustrations/about-explore.webp",
+      "variants": {
+        "web": "assets/illustrations/about-explore-web.webp",
+        "png": "assets/illustrations/about-explore.png"
+      },
+      "dimensions": "1400x1050 (desktop), 800x600 (web)",
+      "recommendedDisplaySize": "400px–560px wide in editorial split sections",
+      "intendedUse": "About page illustration 1: radial fan of blank frosted glass cards representing exploring possibilities."
+    },
+    {
+      "id": "about-compare",
+      "group": "illustrations",
+      "primary": "assets/illustrations/about-compare.webp",
+      "variants": {
+        "web": "assets/illustrations/about-compare-web.webp",
+        "png": "assets/illustrations/about-compare.png"
+      },
+      "dimensions": "1400x1050 (desktop), 800x600 (web)",
+      "recommendedDisplaySize": "400px–560px wide in editorial split sections",
+      "intendedUse": "About page illustration 2: aligned parallel frosted glass cards representing comparing and refining a shortlist."
+    },
+    {
+      "id": "icon-add-name",
+      "group": "icons",
+      "primary": "assets/icons/icon-add-name.svg",
+      "variants": { "png": "assets/icons/icon-add-name.png" },
+      "recommendedDisplaySize": "24x24px–32x32px (UI), 40x48px (feature cards)",
+      "intendedUse": "Feature icon: Add or collect a name."
+    },
+    {
+      "id": "icon-pronunciation",
+      "group": "icons",
+      "primary": "assets/icons/icon-pronunciation.svg",
+      "variants": { "png": "assets/icons/icon-pronunciation.png" },
+      "recommendedDisplaySize": "24x24px–32x32px (UI), 40x48px (feature cards)",
+      "intendedUse": "Feature icon: Say a name aloud / pronunciation."
+    },
+    {
+      "id": "icon-spelling",
+      "group": "icons",
+      "primary": "assets/icons/icon-spelling.svg",
+      "variants": { "png": "assets/icons/icon-spelling.png" },
+      "recommendedDisplaySize": "24x24px–32x32px (UI), 40x48px (feature cards)",
+      "intendedUse": "Feature icon: Check spelling and readability."
+    },
+    {
+      "id": "icon-variations",
+      "group": "icons",
+      "primary": "assets/icons/icon-variations.svg",
+      "variants": { "png": "assets/icons/icon-variations.png" },
+      "recommendedDisplaySize": "24x24px–32x32px (UI), 40x48px (feature cards)",
+      "intendedUse": "Feature icon: Explore name variations."
+    },
+    {
+      "id": "icon-compare",
+      "group": "icons",
+      "primary": "assets/icons/icon-compare.svg",
+      "variants": { "png": "assets/icons/icon-compare.png" },
+      "recommendedDisplaySize": "24x24px–32x32px (UI), 40x48px (feature cards)",
+      "intendedUse": "Feature icon: Compare two or more names."
+    },
+    {
+      "id": "icon-shortlist",
+      "group": "icons",
+      "primary": "assets/icons/icon-shortlist.svg",
+      "variants": { "png": "assets/icons/icon-shortlist.png" },
+      "recommendedDisplaySize": "24x24px–32x32px (UI), 40x48px (feature cards)",
+      "intendedUse": "Feature icon: Save a shortlist."
+    },
+    {
+      "id": "icon-share-feedback",
+      "group": "icons",
+      "primary": "assets/icons/icon-share-feedback.svg",
+      "variants": { "png": "assets/icons/icon-share-feedback.png" },
+      "recommendedDisplaySize": "24x24px–32x32px (UI), 40x48px (feature cards)",
+      "intendedUse": "Feature icon: Share a shortlist or invite feedback."
+    },
+    {
+      "id": "icon-checklist",
+      "group": "icons",
+      "primary": "assets/icons/icon-checklist.svg",
+      "variants": { "png": "assets/icons/icon-checklist.png" },
+      "recommendedDisplaySize": "24x24px–32x32px (UI), 40x48px (feature cards)",
+      "intendedUse": "Feature icon: Review practical name considerations."
+    },
+    {
+      "id": "category-baby",
+      "group": "categories",
+      "primary": "assets/categories/category-baby.svg",
+      "variants": { "png": "assets/categories/category-baby.png" },
+      "recommendedDisplaySize": "28x28px–36x36px (pills), 48x56px (category cards)",
+      "intendedUse": "Category icon: Baby names."
+    },
+    {
+      "id": "category-pet",
+      "group": "categories",
+      "primary": "assets/categories/category-pet.svg",
+      "variants": { "png": "assets/categories/category-pet.png" },
+      "recommendedDisplaySize": "28x28px–36x36px (pills), 48x56px (category cards)",
+      "intendedUse": "Category icon: Pet names."
+    },
+    {
+      "id": "category-business",
+      "group": "categories",
+      "primary": "assets/categories/category-business.svg",
+      "variants": { "png": "assets/categories/category-business.png" },
+      "recommendedDisplaySize": "28x28px–36x36px (pills), 48x56px (category cards)",
+      "intendedUse": "Category icon: Business or brand names."
+    },
+    {
+      "id": "category-team",
+      "group": "categories",
+      "primary": "assets/categories/category-team.svg",
+      "variants": { "png": "assets/categories/category-team.png" },
+      "recommendedDisplaySize": "28x28px–36x36px (pills), 48x56px (category cards)",
+      "intendedUse": "Category icon: Team or group names."
+    },
+    {
+      "id": "category-project",
+      "group": "categories",
+      "primary": "assets/categories/category-project.svg",
+      "variants": { "png": "assets/categories/category-project.png" },
+      "recommendedDisplaySize": "28x28px–36x36px (pills), 48x56px (category cards)",
+      "intendedUse": "Category icon: Creative project or character names."
+    },
+    {
+      "id": "background-ribbon",
+      "group": "backgrounds",
+      "primary": "assets/backgrounds/background-ribbon.svg",
+      "variants": {
+        "webp": "assets/backgrounds/background-ribbon.webp",
+        "web": "assets/backgrounds/background-ribbon-web.webp",
+        "png": "assets/backgrounds/background-ribbon.png"
+      },
+      "recommendedDisplaySize": "1200px–1920px full-bleed ambient section wave",
+      "intendedUse": "Decorative background element: soft translucent glass ribbon behind wide sections."
+    },
+    {
+      "id": "background-orbit",
+      "group": "backgrounds",
+      "primary": "assets/backgrounds/background-orbit.svg",
+      "variants": {
+        "webp": "assets/backgrounds/background-orbit.webp",
+        "png": "assets/backgrounds/background-orbit.png"
+      },
+      "recommendedDisplaySize": "640x640px–1100x1100px ambient curve",
+      "intendedUse": "Decorative background element: faint orbital curve behind hero or studio sections."
+    },
+    {
+      "id": "background-blur",
+      "group": "backgrounds",
+      "primary": "assets/backgrounds/background-blur.svg",
+      "variants": {
+        "webp": "assets/backgrounds/background-blur.webp",
+        "png": "assets/backgrounds/background-blur.png"
+      },
+      "recommendedDisplaySize": "600x450px–1200x900px behind glass surfaces",
+      "intendedUse": "Decorative background element: low-contrast ambient glow behind liquid-glass panels."
+    }
+  ]
+}
